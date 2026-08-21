@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<!-- 
+Cloudinary is required to be setup for the poster_url
+
+Show is used for when multiple episodes from different seasons are added. -->
+Commenting out the <show> part and go to Settings, Notifications & Newsletters, uncheck Group Notifications by TV Show or Artist,
+leave Group Notifications by Season or Album checked.
+That makes the notifications send info when you add multiple episodes from different seasons of one show. 
+So each season of each show will send a notification and mention the specific episodes added in each season.
+
+<show><h2>{show_name} - Season {season_num} </show><episode> - S{season_num}E{episode_num} - {episode_name}</episode> were recently added to Plex.</h2>
+-->
+
+<movie><h2>{title} ({year}) was recently added to Plex.</h2> </movie>
+<season><h2>{show_name}- Season {season_num} Episodes {episode_num} were recently added to Plex.</h2> </season>
+<episode><h2>{show_name} - S{season_num}E{episode_num} - {episode_name} was recently added to Plex.</h2></episode> 
+
+<p>{tagline}</p>
+<movie>Released: {release_date}<br></movie> 
+<episode>Released: {release_date}<br></episode> 
+<movie>IMDB Rating (out of 10): {rating} <br><br> </movie>
+<episode>IMDB Rating (out of 10): {rating} <br><br> </episode>
+Summary: {summary} <br><br>
+
+<a href={imdb_url}>Click to view on IMDB</a><br>
+
+<!-- Click the poster to open the movie<br>
+<a href={plex_url}> -->
+
+<img src={poster_url} alt={title} ></a>
+
+</body>
+</html>
